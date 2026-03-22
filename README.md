@@ -1,6 +1,6 @@
 # DoF Calc
 
-> **[Download for macOS (Apple Silicon)](https://github.com/dragontpe/dof-calc/releases/latest/download/DoF.Calc_0.1.0_aarch64.dmg)** — Open the DMG and drag to Applications.
+> **[Download for macOS](https://github.com/dragontpe/dof-calc/releases/latest/download/DoF.Calc_0.1.0_universal.dmg)** — Works on both Apple Silicon and Intel Macs. Open the DMG and drag to Applications.
 
 ![DoF Calc screenshot](screenshot.png)
 
